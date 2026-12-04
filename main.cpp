@@ -17,7 +17,7 @@
 
 #include "libs/argparse/argparse.hpp"
 
-#define APP_VERSION "1.2.0"
+#define APP_VERSION "1.2.1"
 
 
 int main(int argc, char *argv[]) {

@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.30)
-project(DosboxStagingReplacer VERSION 1.2.0)
+project(DosboxStagingReplacer VERSION 1.2.1)
 
 include(CTest)
 enable_testing()
